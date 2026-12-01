@@ -160,6 +160,8 @@ chart). - Monthly revenue performance (area/line chart).
 **Purpose:** Compare business-line profitability and scale, and review
 monthly revenue movements.
 
+<img width="1341" height="739" alt="Screenshot 2026-11-11 225137" src="https://github.com/user-attachments/assets/7e3ef9cd-2377-4fee-b3c7-1d6b90251fbf" />
+
 ### Page 2 --- Expense and Efficiency Analysis
 
 **Visualisations** - Expense breakdown by subgroup (horizontal bar
@@ -167,6 +169,9 @@ chart). - Monthly expense distribution by subgroup (matrix with
 conditional formatting). - Monthly expense-to-revenue ratio (line
 chart). - Monthly expense-to-revenue ratio by business line
 (multi-series line chart).
+
+<img width="1338" height="745" alt="Screenshot 2026-11-11 225157" src="https://github.com/user-attachments/assets/23435317-1197-4a0e-b8c9-a5fa06562e53" />
+
 
 **Purpose:** Identify major expense categories, inspect monthly expense
 distributions and compare the proportion of revenue consumed by expenses
